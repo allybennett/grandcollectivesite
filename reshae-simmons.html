@@ -53,10 +53,20 @@
       }
 
       .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
         font-family: "Playfair Display", Georgia, serif;
         font-size: 1.35rem;
         font-weight: 700;
         letter-spacing: 0.22em;
+      }
+
+      .brand-logo {
+        width: 42px;
+        height: 42px;
+        flex: 0 0 42px;
+        object-fit: contain;
       }
 
       .button {
@@ -168,6 +178,13 @@
         gap: 12px;
       }
 
+      .info-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 0.58fr) minmax(0, 0.42fr);
+        gap: 22px;
+        align-items: start;
+      }
+
       .hours-row {
         display: flex;
         justify-content: space-between;
@@ -191,9 +208,7 @@
       }
 
       .policy-note {
-        margin: 28px 0 0;
-        padding-top: 24px;
-        border-top: 1px solid rgba(36, 35, 31, 0.13);
+        max-width: 760px;
       }
 
       .service-row {
@@ -356,6 +371,7 @@
         }
 
         .grid,
+        .info-grid,
         .portfolio-editorial,
         .portfolio-intro {
           grid-template-columns: 1fr;
@@ -382,7 +398,7 @@
   <body>
     <header class="topbar">
       <div class="shell topbar-inner">
-        <a class="brand" href="index.html">GRAND COLLECTIVE</a>
+        <a class="brand" href="index.html"><img class="brand-logo" src="assets/gc-logo-header.png" alt="" aria-hidden="true" /><span>GRAND COLLECTIVE</span></a>
         <div class="actions">
           <a class="button secondary" href="index.html#team">Back to Team</a>
           <a class="button" href="https://grandcollectivehuntsville.glossgenius.com/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnZsfAuqTr_RcY8JZEIVzweWNhP7jleYzl6DCCFfzknb7yKL3kQBgJH4zd3f0_aem_VkhIuakeYxaHfkdkt6CN2g" target="_blank" rel="noopener noreferrer">Book Now</a>
@@ -547,19 +563,21 @@
       <section class="section">
         <div class="shell">
           <p class="eyebrow">Client Info</p>
-          <h2>Hours</h2>
-          <div class="panel">
-            <h3>Business Hours</h3>
-            <div class="hours-list">
-              <div class="hours-row"><strong>Monday</strong><span>Closed</span></div>
-              <div class="hours-row"><strong>Tuesday</strong><span>8:30 AM - 1:30 PM</span></div>
-              <div class="hours-row"><strong>Wednesday</strong><span>8:30 AM - 1:30 PM</span></div>
-              <div class="hours-row"><strong>Thursday</strong><span>8:30 AM - 1:30 PM</span></div>
-              <div class="hours-row"><strong>Friday</strong><span>8:30 AM - 1:30 PM</span></div>
-              <div class="hours-row"><strong>Saturday</strong><span>Closed</span></div>
-              <div class="hours-row"><strong>Sunday</strong><span>Closed</span></div>
+          <h2>Hours + Policies</h2>
+          <div class="info-grid">
+            <div class="panel">
+              <h3>Business Hours</h3>
+              <div class="hours-list">
+                <div class="hours-row"><strong>Monday</strong><span>Closed</span></div>
+                <div class="hours-row"><strong>Tuesday</strong><span>8:30 AM - 1:30 PM</span></div>
+                <div class="hours-row"><strong>Wednesday</strong><span>8:30 AM - 1:30 PM</span></div>
+                <div class="hours-row"><strong>Thursday</strong><span>8:30 AM - 1:30 PM</span></div>
+                <div class="hours-row"><strong>Friday</strong><span>8:30 AM - 1:30 PM</span></div>
+                <div class="hours-row"><strong>Saturday</strong><span>Closed</span></div>
+                <div class="hours-row"><strong>Sunday</strong><span>Closed</span></div>
+              </div>
             </div>
-            <div class="policy-note">
+            <div class="panel policy-note">
               <h3>Cancellation Policy</h3>
               <p>
                 Cancellation policy is 50% of the service if cancelled within 24 hours or for a no-show.

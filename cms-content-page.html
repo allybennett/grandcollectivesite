@@ -74,9 +74,19 @@
       }
 
       .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
         font-size: 1.25rem;
         font-weight: 700;
         letter-spacing: 0.22em;
+      }
+
+      .brand-logo {
+        width: 42px;
+        height: 42px;
+        flex: 0 0 42px;
+        object-fit: contain;
       }
 
       nav {
@@ -263,7 +273,7 @@
   <body>
     <header>
       <div class="shell topbar">
-        <a class="brand" href="index.html">GRAND COLLECTIVE</a>
+        <a class="brand" href="index.html"><img class="brand-logo" src="assets/gc-logo-header.png" alt="" aria-hidden="true" /><span>GRAND COLLECTIVE</span></a>
         <nav>
           <a href="#home">Home</a>
           <a href="#team">Team</a>

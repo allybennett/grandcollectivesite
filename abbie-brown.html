@@ -70,10 +70,20 @@
       }
 
       .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
         font-family: "Playfair Display", Georgia, serif;
         font-size: 1.35rem;
         font-weight: 700;
         letter-spacing: 0.22em;
+      }
+
+      .brand-logo {
+        width: 42px;
+        height: 42px;
+        flex: 0 0 42px;
+        object-fit: contain;
       }
 
       .button {
@@ -553,7 +563,7 @@
   <body>
     <header class="topbar">
       <div class="shell topbar-inner">
-        <a class="brand" href="index.html">GRAND COLLECTIVE</a>
+        <a class="brand" href="index.html"><img class="brand-logo" src="assets/gc-logo-header.png" alt="" aria-hidden="true" /><span>GRAND COLLECTIVE</span></a>
         <div class="actions">
           <a class="button secondary" href="index.html#team">Back to Team</a>
           <a class="button" href="https://grandcollectivehuntsville.glossgenius.com/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnZsfAuqTr_RcY8JZEIVzweWNhP7jleYzl6DCCFfzknb7yKL3kQBgJH4zd3f0_aem_VkhIuakeYxaHfkdkt6CN2g" target="_blank" rel="noopener noreferrer">Book Now</a>

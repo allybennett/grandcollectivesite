@@ -78,8 +78,18 @@
       }
 
       .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
         line-height: 1;
         min-width: max-content;
+      }
+
+      .brand-logo {
+        width: 46px;
+        height: 46px;
+        flex: 0 0 46px;
+        object-fit: contain;
       }
 
       .brand-primary {
@@ -461,11 +471,19 @@
         gap: 22px;
       }
 
+      .gallery.is-single {
+        grid-template-columns: 1fr;
+      }
+
       .gallery img {
         height: min(470px, 62vw);
         object-fit: cover;
         object-position: center;
         box-shadow: var(--shadow);
+      }
+
+      .gallery.is-single img {
+        height: min(620px, 62vw);
       }
 
       .gallery img:first-child {
@@ -786,8 +804,11 @@
     <header class="site-header">
       <div class="shell header-inner">
         <a class="brand" href="#home" aria-label="Grand Collective home">
-          <span class="brand-primary">GRAND</span>
-          <span class="brand-secondary">COLLECTIVE</span>
+          <img class="brand-logo" src="assets/gc-logo-header.png" alt="" aria-hidden="true" />
+          <span>
+            <span class="brand-primary">GRAND</span>
+            <span class="brand-secondary">COLLECTIVE</span>
+          </span>
         </a>
 
         <nav class="nav" aria-label="Primary navigation">
@@ -1069,14 +1090,10 @@
             </p>
           </div>
 
-          <div class="gallery">
+          <div class="gallery is-single">
             <img
-              src="assets/salon-styling-station.jpeg"
-              alt="Grand Collective styling station and retail shelves"
-            />
-            <img
-              src="assets/salon-lounge.jpeg"
-              alt="Grand Collective lounge seating with patterned rug, plants, and wall art"
+              src="assets/gallery-styling-station.jpeg"
+              alt="Grand Collective styling station with green salon chairs, mirrors, and retail shelves"
             />
           </div>
         </div>
@@ -1088,7 +1105,7 @@
             “The best salon experience I’ve ever had. The space is gorgeous, the team is so kind, and my hair has never
             looked better.”
           </p>
-          <p class="quote-name">Jessica M.</p>
+          <p class="quote-name">Ally B.</p>
         </div>
       </section>
 
@@ -1229,7 +1246,7 @@
               <p><strong>Email:</strong> <a href="mailto:grand.collective.hsv@gmail.com">grand.collective.hsv@gmail.com</a></p>
               <p><strong>Instagram:</strong> @grandcollective</p>
             </div>
-            <a class="button" href="https://www.glossgenius.com" target="_blank" rel="noopener noreferrer">Book Now</a>
+            <a class="button" href="#team">Book Now</a>
           </div>
         </div>
       </section>
