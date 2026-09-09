@@ -319,13 +319,14 @@
       }
 
       .portfolio-masonry {
-        column-count: 2;
-        column-gap: 24px;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
       }
 
       .portfolio-piece {
         break-inside: avoid;
-        margin: 0 0 24px;
+        margin: 0;
       }
 
       .portfolio-piece.is-hidden {
@@ -383,7 +384,7 @@
         }
 
         .portfolio-masonry {
-          column-count: 1;
+          grid-template-columns: 1fr;
         }
       }
 
@@ -411,7 +412,7 @@
         <div class="shell grid">
           <img
             class="portrait reshae-photo"
-            src="assets/reshae-simmons.jpeg"
+            src="assets/reshae-profile.jpg"
             alt="Reshae Simmons"
           />
           <div>
@@ -478,20 +479,6 @@
           <div class="panel">
             <div class="service-row">
               <div>
-                <strong>✨The Weekly Reset✨</strong>
-                <p>
-                  Reshae is building and refining her signature blowout. She’s looking for a few clients who want to be
-                  part of that process. Includes 4 blowouts for $100, with a full shampoo and scalp massage, blow dry,
-                  and styled finish each visit. Perfect if you love feeling put together without the daily effort.
-                </p>
-              </div>
-              <div class="price sale-price">
-                <span class="original-price">$120</span>
-                <span>$100</span>
-              </div>
-            </div>
-            <div class="service-row">
-              <div>
                 <strong>Shampoo & Blowdry</strong>
                 <p>
                   Experience a rejuvenating hair cleanse followed by a professional blowout for a flawless finish that
@@ -511,6 +498,27 @@
                 <p>15+ min</p>
               </div>
               <div class="price">$10+</div>
+            </div>
+            <div class="service-row">
+              <div>
+                <strong>Permanent Keratin Smoothing</strong>
+                <p>
+                  Maximum smoothing, curl reduction, and shine. Eliminates frizz and dryness while improving
+                  manageability. Best for coarse and resistant hair types. Lasts up to 16 weeks.
+                </p>
+              </div>
+              <div class="price">$250</div>
+            </div>
+            <div class="service-row">
+              <div>
+                <strong>6 Week Keratin Color Lock &amp; Smooth</strong>
+                <p>
+                  Works on all hair types for up to 4-6 weeks. Locks in color, extends vibrancy, and protects from
+                  fading. Makes hair humidity and frizz resistant for 3-6 weeks. Add-on to all color services in just 15
+                  extra minutes. Reduces frizz and blocks humidity.
+                </p>
+              </div>
+              <div class="price">$75</div>
             </div>
             <div class="service-row">
               <div>
@@ -568,13 +576,8 @@
             <div class="panel">
               <h3>Business Hours</h3>
               <div class="hours-list">
-                <div class="hours-row"><strong>Monday</strong><span>Closed</span></div>
-                <div class="hours-row"><strong>Tuesday</strong><span>8:30 AM - 3:00 PM</span></div>
-                <div class="hours-row"><strong>Wednesday</strong><span>8:30 AM - 3:00 PM</span></div>
-                <div class="hours-row"><strong>Thursday</strong><span>8:30 AM - 3:00 PM</span></div>
-                <div class="hours-row"><strong>Friday</strong><span>8:30 AM - 1:30 PM</span></div>
-                <div class="hours-row"><strong>Saturday</strong><span>Closed</span></div>
-                <div class="hours-row"><strong>Sunday</strong><span>Closed</span></div>
+                <div class="hours-row"><strong>Tuesday, Thursday, Friday</strong><span>9:00 AM - 1:30 PM</span></div>
+                <div class="hours-row"><strong>Wednesday</strong><span>9:00 AM - 6:00 PM</span></div>
               </div>
             </div>
             <div class="panel policy-note">
@@ -594,6 +597,7 @@
             <button type="button" data-filter="blondes" aria-pressed="false">Blondes</button>
             <button type="button" data-filter="brunettes" aria-pressed="false">Brunettes</button>
             <button type="button" data-filter="custom-color" aria-pressed="false">Custom Color</button>
+            <button type="button" data-filter="cuts" aria-pressed="false">Cuts</button>
             <button type="button" data-filter="styling" aria-pressed="false">Styling</button>
           </aside>
           <div>
@@ -604,30 +608,33 @@
               </div>
               <div>
                 <p class="portfolio-note">
-                  Personalized color, movement, and everyday styles with a thoughtful finish.
+                  Personalized color, movement, smoothing, and everyday styles with a thoughtful finish.
                 </p>
                 <p class="portfolio-signature">- Reshae Simmons</p>
               </div>
             </div>
 
             <div class="portfolio-masonry">
-              <figure class="portfolio-piece" data-categories="blondes custom-color">
-                <img src="assets/reshae-portfolio-rose-brunette.jpg" alt="Rose brunette color by Reshae Simmons" />
+              <figure class="portfolio-piece" data-categories="custom-color styling">
+                <img src="assets/reshae-portfolio-copper-money-piece.png" alt="Copper money piece color by Reshae Simmons" />
+              </figure>
+              <figure class="portfolio-piece" data-categories="custom-color styling">
+                <img src="assets/reshae-portfolio-copper-layers.jpeg" alt="Copper layered color by Reshae Simmons" />
               </figure>
               <figure class="portfolio-piece" data-categories="blondes custom-color styling">
                 <img src="assets/reshae-portfolio-honey-blonde.jpg" alt="Honey blonde waves by Reshae Simmons" />
               </figure>
-              <figure class="portfolio-piece" data-categories="brunettes custom-color">
-                <img src="assets/reshae-portfolio-dimensional-blonde-1.jpg" alt="Dimensional blonde by Reshae Simmons" />
+              <figure class="portfolio-piece" data-categories="brunettes styling">
+                <img src="assets/reshae-portfolio-long-brunette-finish.jpeg" alt="Long brunette smooth finish by Reshae Simmons" />
               </figure>
-              <figure class="portfolio-piece" data-categories="blondes custom-color styling">
-                <img src="assets/reshae-portfolio-dimensional-blonde-2.jpg" alt="Blonde highlight work by Reshae Simmons" />
+              <figure class="portfolio-piece" data-categories="brunettes cuts">
+                <img src="assets/reshae-portfolio-soft-brunette-bob.jpeg" alt="Soft brunette bob haircut by Reshae Simmons" />
               </figure>
-              <figure class="portfolio-piece" data-categories="brunettes custom-color styling">
-                <img src="assets/reshae-portfolio-soft-brunette-bob.jpeg" alt="Soft brunette bob haircut and color by Reshae Simmons" />
+              <figure class="portfolio-piece" data-categories="blondes custom-color">
+                <img src="assets/reshae-portfolio-bright-blonde.png" alt="Bright blonde color by Reshae Simmons" />
               </figure>
-              <figure class="portfolio-piece" data-categories="brunettes custom-color styling">
-                <img src="assets/reshae-portfolio-long-brunette-finish.jpeg" alt="Long brunette haircut and smooth color by Reshae Simmons" />
+              <figure class="portfolio-piece" data-categories="brunettes cuts styling">
+                <img src="assets/reshae-portfolio-long-brunette-layers.png" alt="Long brunette layered haircut by Reshae Simmons" />
               </figure>
             </div>
 
