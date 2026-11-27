@@ -241,8 +241,13 @@
         display: grid;
         grid-template-columns: 1fr auto;
         gap: 18px;
-        padding-bottom: 14px;
+        padding: 14px 0;
         border-bottom: 1px solid var(--line);
+      }
+
+      .service-row:first-child,
+      .service-dropdown:first-child {
+        padding-top: 0;
       }
 
       .service-row:last-child {
@@ -368,6 +373,21 @@
           height: auto;
           aspect-ratio: 4 / 5;
         }
+      }
+      .service-meta { margin-top: 8px; color: #6f6a62; font-size: 0.9rem; font-weight: 700; }
+      .service-row p, .service-dropdown p { margin: 6px 0 0; }
+      .service-dropdown { padding: 14px 0; border-bottom: 1px solid rgba(36, 35, 31, 0.13); }
+      .service-dropdown summary { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 18px; cursor: pointer; list-style: none; }
+      .service-dropdown summary::-webkit-details-marker { display: none; }
+      .service-dropdown summary::after { content: "+"; color: #a56752; font-weight: 800; }
+      .service-dropdown[open] summary::after { content: "\2212"; }
+      .option-list { margin-top: 10px; padding-left: 14px; border-left: 2px solid rgba(165, 103, 82, 0.24); }
+      .option-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; padding: 10px 0; }
+      .option-row + .option-row { border-top: 1px solid rgba(36, 35, 31, 0.08); }
+      .option-row .service-meta { display: block; margin-top: 4px; }
+      @media (max-width: 620px) {
+        .service-row, .service-dropdown summary { gap: 10px; }
+        .option-row { gap: 8px; }
       }
     </style>
     <style>
@@ -657,111 +677,205 @@
         <div class="shell">
           <p class="eyebrow">Services + Pricing</p>
           <h2>Book With Abbie</h2>
-          <div class="panel service-list">
-            <div class="service-group">
-              <h3>Custom Color</h3>
-              <p class="service-note">Gloss, haircut, and blowdry included. Additional time is $80 per hour after the first 3 hours.</p>
-              <div class="service-row">
+          <div class="panel">
+            <div class="service-row">
+              <div>
+                <strong>Permanent Keratin Smoothing</strong>
+                <p>Maximum smoothing, curl reduction and shine.</p>
+                <p>Eliminates frizz and dryness while improving manageability.</p>
+                <p>Best for coarse and resistant hair types.</p>
+                <p>Lasts up to 16 weeks.</p>
+                <div class="service-meta">150 min</div>
+              </div>
+              <div class="price">$250+</div>
+            </div>
+            <div class="service-row">
+              <div>
+                <strong>6 Week Keratin Color Lock &amp; Smooth</strong>
+                <p>Works on all hair types for up to 4-6 weeks.</p>
+                <p>Locks in color, extends vibrancy and protects from fading. Makes hair humidity and frizz resistant for 3-6 weeks.</p>
+                <p>Add-on to all color services in just 15 extra minutes.</p>
+                <p>Reduces frizz and blocks humidity.</p>
+                <div class="service-meta">90 min</div>
+              </div>
+              <div class="price">$75</div>
+            </div>
+            <div class="service-row">
+              <div>
+                <strong>Shampoo Blowout Style</strong>
+                <div class="service-meta">45 min</div>
+              </div>
+              <div class="price">$65</div>
+            </div>
+            <details class="service-dropdown">
+              <summary>
                 <div>
-                  <strong>Full Custom Color</strong>
-                  <span>Full dimensional color service.</span>
+                  <strong>Haircuts</strong>
+                  <div class="service-meta">4 options &middot; $55+ &middot; 30+ min</div>
                 </div>
-                <div class="price">$350</div>
+              </summary>
+              <div class="option-list">
+                <div class="option-row"><div><strong>Custom Haircut</strong><div class="service-meta">45 min</div></div><div class="price">$100+</div></div>
+                <div class="option-row"><div><strong>Kids Cut</strong><div class="service-meta">30 min</div></div><div class="price">$55</div></div>
+                <div class="option-row"><div><strong>Mens Cut</strong><div class="service-meta">30 min</div></div><div class="price">$65</div></div>
+                <div class="option-row"><div><strong>Custom Haircut (with color Service)</strong><div class="service-meta">45 min</div></div><div class="price">$75</div></div>
               </div>
-              <div class="service-row">
+            </details>
+            <div class="service-row">
+              <div>
+                <strong>Deep Conditioning Treatment</strong>
+                <p>This appointment does not include a haircut or blow-dry style. Add a Custom Cut with Color or Blow-Dry Style when booking. Deep conditioning treatments are charged &agrave; la carte.</p>
+                <div class="service-meta">15 min</div>
+              </div>
+              <div class="price">$25</div>
+            </div>
+            <div class="service-row">
+              <div>
+                <strong>Bond Builder for Damaged Hair</strong>
+                <div class="service-meta">15 min</div>
+              </div>
+              <div class="price">$50</div>
+            </div>
+            <div class="service-row">
+              <div>
+                <strong>Full Custom Color</strong>
+                <p>Full dimensional color service.</p>
+                <p>Gloss, haircut, and blowdry included. Additional time is $80 per hour after the first 3 hours.</p>
+                <div class="service-meta">165 min</div>
+              </div>
+              <div class="price">$350</div>
+            </div>
+            <div class="service-row">
+              <div>
+                <strong>Partial Custom Color</strong>
+                <p>Partial dimensional color service.</p>
+                <p>Gloss, haircut, and blowdry included. Additional time is $80 per hour after the first 3 hours.</p>
+                <div class="service-meta">150 min</div>
+              </div>
+              <div class="price">$280</div>
+            </div>
+            <div class="service-row">
+              <div>
+                <strong>Color or Clear Gloss</strong>
+                <p>This appointment does not include a haircut or blow-dry style. Add a Custom Haircut with Color or Blow-Dry Style when booking. Gloss and Toner appointments are charged &agrave; la carte.</p>
+                <div class="service-meta">30 min</div>
+              </div>
+              <div class="price">$60</div>
+            </div>
+            <div class="service-row">
+              <div>
+                <strong>All Over Base Color</strong>
+                <p>This appointment does not include a haircut or blow-dry style. Add a Custom Haircut with Color or Blow-Dry Style when booking. Base Color appointments are charged &agrave; la carte.</p>
+                <div class="service-meta">75 min</div>
+              </div>
+              <div class="price">$175</div>
+            </div>
+            <div class="service-row">
+              <div>
+                <strong>Base Color Root Retouch</strong>
+                <p>This appointment does not include a haircut or blow-dry style. Add a Custom Haircut with Color or Blow-Dry Style when booking. Base Color appointments are charged &agrave; la carte.</p>
+                <div class="service-meta">65 min</div>
+              </div>
+              <div class="price">$125</div>
+            </div>
+            <div class="service-row">
+              <div>
+                <strong>Root Smudge</strong>
+                <p>This appointment does not include a haircut or blow-dry style. Add a Custom Haircut with Color, Gloss, or Blow-Dry Style when booking. Root Smudge appointments are charged &agrave; la carte.</p>
+                <div class="service-meta">45 min</div>
+              </div>
+              <div class="price">$70</div>
+            </div>
+            <details class="service-dropdown">
+              <summary>
                 <div>
-                  <strong>Partial Custom Color</strong>
-                  <span>Partial dimensional color service.</span>
+                  <strong>Weft Extensions</strong>
+                  <p>Beaded weft extensions do not use heat, glue, tape, or chemicals during the installation process. Instead, your hair is paired with the extension and sewn into place in a way that will not damage your hair follicle.</p>
+                  <p>$150 per row installed</p>
+                  <div class="service-meta">2 options &middot; $55+ &middot; 30+ min</div>
                 </div>
-                <div class="price">$280</div>
+              </summary>
+              <div class="option-list">
+                <div class="option-row"><div><strong>Weft Extension Maintenance</strong><div class="service-meta">30 min</div></div><div class="price">$55+</div></div>
+                <div class="option-row"><div><strong>Weft Extension Install</strong><div class="service-meta">120 min</div></div><div class="price">$155+</div></div>
               </div>
-            </div>
-
-            <div class="service-group">
-              <h3>A La Cárte</h3>
-              <div class="service-row"><div><strong>Base Color Root Retouch</strong></div><div class="price">$125</div></div>
-              <div class="service-row"><div><strong>All Over Color</strong></div><div class="price">$175</div></div>
-              <div class="service-row"><div><strong>Color or Clear Gloss</strong></div><div class="price">$60</div></div>
-              <div class="service-row"><div><strong>Root Smudge</strong></div><div class="price">$70</div></div>
-              <div class="service-row"><div><strong>Blowout Style</strong></div><div class="price">$60</div></div>
-              <div class="service-row">
-                <div><strong>Custom Haircut</strong><span>$75 with color services.</span></div>
-                <div class="price">$100</div>
+            </details>
+            <details class="service-dropdown">
+              <summary>
+                <div>
+                  <strong>Tape-In Extensions</strong>
+                  <p>Gentle on the hair with medical-grade adhesive. Wefts come pre-taped and require no tools or heat. Installation can be done in as little as 30 minutes. Tape-ins create a seamless blend to add volume and length. This install lasts 4-8 weeks between move-up appointments with proper care.</p>
+                  <div class="service-meta">3 options &middot; $55+ &middot; 20+ min</div>
+                </div>
+              </summary>
+              <div class="option-list">
+                <div class="option-row"><div><strong>Tape-In Extension Installation</strong><div class="service-meta">30 min</div></div><div class="price">$250</div></div>
+                <div class="option-row"><div><strong>Tape-In Extension Removal</strong><div class="service-meta">20 min</div></div><div class="price">$125</div></div>
+                <div class="option-row"><div><strong>Tape-In Retape</strong><div class="service-meta">30 min</div></div><div class="price">$55</div></div>
               </div>
-              <div class="service-row"><div><strong>Small Kids</strong></div><div class="price">$55</div></div>
-              <div class="service-row"><div><strong>Princess/Fairy Hair Add-On</strong></div><div class="price">$45</div></div>
-              <div class="service-row"><div><strong>Deep Conditioning</strong></div><div class="price">$25</div></div>
-              <div class="service-row"><div><strong>Olaplex</strong></div><div class="price">$50</div></div>
-              <div class="service-row"><div><strong>K18</strong></div><div class="price">$50</div></div>
-              <div class="service-row"><div><strong>Six Week Keratin Smoothing</strong></div><div class="price">$75</div></div>
-              <div class="service-row"><div><strong>Permanent Keratin Smoothing</strong></div><div class="price">$250+</div></div>
-              <div class="service-row"><div><strong>Special Occasion Formal Style</strong></div><div class="price">$150</div></div>
-              <div class="service-row"><div><strong>Bridal Style</strong></div><div class="price">$250</div></div>
-              <div class="service-row"><div><strong>Travel Fee Within 45 Miles</strong></div><div class="price">$100</div></div>
-              <div class="service-row"><div><strong>Eyebrow Wax</strong></div><div class="price">$20</div></div>
-              <div class="service-row"><div><strong>Face Wax</strong></div><div class="price">$55</div></div>
-              <div class="service-row"><div><strong>Lip Wax</strong></div><div class="price">$15</div></div>
-              <div class="service-row"><div><strong>Eyebrow Wax with Tint</strong></div><div class="price">$40</div></div>
-            </div>
-
-            <div class="service-group">
-              <h3>Hair Extension Services</h3>
-              <p class="service-note">
-                Pricing for extension services is install only. Pricing does not include hair for installation.
-                Consultations are free.
-              </p>
-            </div>
-
-            <div class="service-group">
-              <h3>Tape-In Extension Installation</h3>
-              <p class="service-note">
-                Gentle on the hair with medical-grade adhesive. Wefts come pre-taped and require no tools or heat.
-                Installation can be done in as little as 30 minutes. Tape-ins create a seamless blend to add volume and
-                length. This install lasts 4-8 weeks between move-up appointments with proper care.
-              </p>
-              <div class="service-row"><div><strong>Install</strong></div><div class="price">$250</div></div>
-              <div class="service-row"><div><strong>Removal</strong></div><div class="price">$75</div></div>
-              <div class="service-row"><div><strong>Removal and Retape</strong></div><div class="price">$100</div></div>
-            </div>
-
-            <div class="service-group">
-              <h3>Cold Fusion I-Tip/Flat Tip Extension Installation</h3>
-              <p class="service-note">
-                An I-tip strand-by-strand method where each strand is attached with a non-slip bead. No glue or heat is
-                required. Flat tip combines the benefits of I-Link and Tape-In, offering a flat, comfortable feel with
-                360° movement with each individual strand.
-              </p>
-              <div class="service-row"><div><strong>Volume</strong></div><div class="price">$500</div></div>
-              <div class="service-row"><div><strong>Volume and Length</strong></div><div class="price">$700</div></div>
-              <div class="service-row"><div><strong>Maintenance Every 2-4 Months</strong></div><div class="price">$420</div></div>
-              <div class="service-row"><div><strong>Removal</strong></div><div class="price">$100</div></div>
-            </div>
-
-            <div class="service-group">
-              <h3>Keratin Hot Fusion Extension Install</h3>
-              <p class="service-note">
-                The only natural fusion method. Keratin tip hair extensions are bonded to the hair using a
-                strand-by-strand method, allowing 360° of natural hair movement. This method is perfect for all hairdos,
-                whether hair is worn up or down. Made with 100% Remy human hair.
-              </p>
-              <div class="service-row">
-                <div><strong>Hair Extensions</strong><span>Per pack of 20 strands.</span></div>
-                <div class="price">$180</div>
+            </details>
+            <details class="service-dropdown">
+              <summary>
+                <div>
+                  <strong>Cold Fusion Extensions</strong>
+                  <p>An I-tip strand-by-strand method where each strand is attached with a non-slip bead. No glue or heat is required. Flat tip combines the benefits of I-Link and Tape-In, offering a flat, comfortable feel with 360&deg; movement with each individual strand.</p>
+                  <div class="service-meta">2 options &middot; $7+ &middot; 45+ min</div>
+                </div>
+              </summary>
+              <div class="option-list">
+                <div class="option-row"><div><strong>Cold Fusion Maintenance Per Strand</strong><div class="service-meta">120 min</div></div><div class="price">$7</div></div>
+                <div class="option-row"><div><strong>Cold Fusion Removal</strong><div class="service-meta">45 min</div></div><div class="price">$125</div></div>
               </div>
-              <div class="service-row"><div><strong>Removal</strong></div><div class="price">$125/hour</div></div>
-            </div>
-
-            <div class="service-group">
-              <h3>Weft Extension Installation</h3>
-              <p class="service-note">
-                Beaded weft extensions do not use heat, glue, tape, or chemicals during the installation process.
-                Instead, your hair is paired with the extension and sewn into place in a way that will not damage your
-                hair follicle.
-              </p>
-              <div class="service-row">
-                <div><strong>Installation</strong><span>Per row installed.</span></div>
-                <div class="price">$150</div>
+            </details>
+            <details class="service-dropdown">
+              <summary>
+                <div>
+                  <strong>Keratin Hot Fusion Extensions</strong>
+                  <p>The only natural fusion method. Keratin tip hair extensions are bonded to the hair using a strand-by-strand method, allowing 360&deg; of natural hair movement. This method is perfect for all hairdos, whether hair is worn up or down. Made with 100% Remy human hair.</p>
+                  <div class="service-meta">2 options &middot; $12+ &middot; 60+ min</div>
+                </div>
+              </summary>
+              <div class="option-list">
+                <div class="option-row"><div><strong>Hot Fusion Installation Per Strand</strong><div class="service-meta">120 min</div></div><div class="price">$12+</div></div>
+                <div class="option-row"><div><strong>Hot Fusion Removal (Per Hour)</strong><div class="service-meta">60 min</div></div><div class="price">$200+</div></div>
               </div>
+            </details>
+            <div class="service-row">
+              <div>
+                <strong>Bridal Style</strong>
+                <p>$125.00 deposit required</p>
+                <div class="service-meta">120 min</div>
+              </div>
+              <div class="price">$250</div>
+            </div>
+            <div class="service-row">
+              <div>
+                <strong>Special Occasion Formal Style</strong>
+                <div class="service-meta">90 min</div>
+              </div>
+              <div class="price">$150</div>
+            </div>
+            <details class="service-dropdown">
+              <summary>
+                <div>
+                  <strong>Waxing</strong>
+                  <div class="service-meta">4 options &middot; $15+ &middot; 10+ min</div>
+                </div>
+              </summary>
+              <div class="option-list">
+                <div class="option-row"><div><strong>Eyebrow Wax</strong><div class="service-meta">15 min</div></div><div class="price">$20</div></div>
+                <div class="option-row"><div><strong>Lip Wax</strong><div class="service-meta">10 min</div></div><div class="price">$15</div></div>
+                <div class="option-row"><div><strong>Eyebrow Wax with Tint</strong><div class="service-meta">20 min</div></div><div class="price">$40</div></div>
+                <div class="option-row"><div><strong>Face Wax</strong><div class="service-meta">30 min</div></div><div class="price">$55</div></div>
+              </div>
+            </details>
+            <div class="service-row">
+              <div>
+                <strong>Consultation</strong>
+                <p>Consultations are free!</p>
+                <div class="service-meta">15 min</div>
+              </div>
+              <div class="price">$0</div>
             </div>
           </div>
         </div>

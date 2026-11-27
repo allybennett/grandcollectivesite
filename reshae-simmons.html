@@ -394,6 +394,27 @@
           line-height: 1.8;
         }
       }
+      .service-meta { margin-top: 8px; color: #6f6a62; font-size: 0.9rem; font-weight: 700; }
+      .service-row p, .service-dropdown p { margin: 6px 0 0; }
+      .service-dropdown { padding: 14px 0; border-bottom: 1px solid rgba(36, 35, 31, 0.13); }
+      .service-dropdown summary { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 18px; cursor: pointer; list-style: none; }
+      .service-dropdown summary::-webkit-details-marker { display: none; }
+      .service-dropdown summary::after { content: "+"; color: #a56752; font-weight: 800; }
+      .service-dropdown[open] summary::after { content: "\2212"; }
+      .option-list { margin-top: 16px; padding-left: 18px; border-left: 2px solid rgba(165, 103, 82, 0.24); }
+      .option-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; padding: 10px 0; }
+      .option-row + .option-row { border-top: 1px solid rgba(36, 35, 31, 0.08); }
+      .option-row .service-meta { display: block; margin-top: 4px; }
+      .addon-list { margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(36, 35, 31, 0.13); }
+      .addon-heading { margin: 0; font-size: 1rem; }
+      .addon-group { margin-top: 12px; }
+      .addon-group h4 { margin: 0; font-size: 0.9rem; }
+      .addon-group .option-row { row-gap: 0; }
+      .addon-group .option-row p { grid-column: 1 / -1; }
+      .addon-cost { text-align: right; }
+      .addon-cost .service-meta { white-space: nowrap; }
+      .tinsel-option { row-gap: 0; }
+      .tinsel-copy { grid-column: 1 / -1; }
     </style>
   </head>
   <body>
@@ -479,90 +500,296 @@
           <div class="panel">
             <div class="service-row">
               <div>
-                <strong>Shampoo & Blowdry</strong>
-                <p>
-                  Experience a rejuvenating hair cleanse followed by a professional blowout for a flawless finish that
-                  will leave you feeling fabulous.
-                </p>
-                <p>45 min</p>
+                <strong>Women&rsquo;s Hair Cut</strong>
+                <p>Revitalize your look with a personalized hair cut, crafted to suit your unique style and preferences. Includes shampoo, conditioning, and blowdry. Hot tool styling is additional.</p>
+                <div class="service-meta">60 min</div>
               </div>
-              <div class="price">$30</div>
+              <div class="price">$35</div>
             </div>
             <div class="service-row">
               <div>
-                <strong>Heat Styling</strong>
-                <p>
-                  Transform your hair with expert heat styling, whether you crave silky straight locks or glamorous curls
-                  for any occasion. Two options: curling iron or straightening iron.
-                </p>
-                <p>15+ min</p>
+                <strong>Bang Trim</strong>
+                <p>Trim the fringe around the face, blow dried to style.</p>
+                <div class="service-meta">15 min</div>
               </div>
-              <div class="price">$10+</div>
+              <div class="price">$10</div>
             </div>
             <div class="service-row">
               <div>
-                <strong>Permanent Keratin Smoothing</strong>
-                <p>
-                  Maximum smoothing, curl reduction, and shine. Eliminates frizz and dryness while improving
-                  manageability. Best for coarse and resistant hair types. Lasts up to 16 weeks.
-                </p>
+                <strong>Men&rsquo;s Hair Cut</strong>
+                <p>Enjoy a precision Men's Hair Cut tailored to suit your style and feature your unique personality. Shampoo and scalp massage included.</p>
+                <div class="service-meta">60 min</div>
               </div>
-              <div class="price">$250</div>
-            </div>
-            <div class="service-row">
-              <div>
-                <strong>6 Week Keratin Color Lock &amp; Smooth</strong>
-                <p>
-                  Works on all hair types for up to 4-6 weeks. Locks in color, extends vibrancy, and protects from
-                  fading. Makes hair humidity and frizz resistant for 3-6 weeks. Add-on to all color services in just 15
-                  extra minutes. Reduces frizz and blocks humidity.
-                </p>
-              </div>
-              <div class="price">$75</div>
+              <div class="price">$35</div>
             </div>
             <div class="service-row">
               <div>
                 <strong>Partial Custom Color</strong>
-                <p>
-                  Enhance your look with a partial custom color, designed to add subtle highlights or lowlights for a
-                  natural, beautiful finish.
-                </p>
-                <p>270 min</p>
+                <p>Enhance your look with a partial custom color, designed to add subtle highlights or lowlights for a natural, beautiful finish! Includes cut and blowdry.</p>
+                <div class="service-meta">270 min</div>
               </div>
               <div class="price">$100</div>
             </div>
             <div class="service-row">
               <div>
                 <strong>Full Custom Color</strong>
-                <p>
-                  Transform your hair with a full custom color service, tailored to your unique style and preferences for
-                  a vibrant, personalized look.
-                </p>
-                <p>300 min</p>
+                <p>Transform your hair with a full custom color service, tailored to your unique style and preferences for a vibrant, personalized look! Includes cut and blowdry.</p>
+                <div class="service-meta">300 min</div>
               </div>
               <div class="price">$150</div>
             </div>
+            <details class="service-dropdown">
+              <summary>
+                <div>
+                  <strong>Base Color Root Retouch</strong>
+                  <p>Color applied to root area only. Blow dry or haircut not included.</p>
+                  <div class="service-meta">4 options &middot; $70+ &middot; 45+ min</div>
+                </div>
+              </summary>
+              <div class="option-list">
+                <div class="option-row"><div><strong>With Blowdry</strong><span class="service-meta">165 min</span></div><div class="price">$95</div></div>
+                <div class="option-row"><div><strong>With Haircut</strong><span class="service-meta">165 min</span></div><div class="price">$100</div></div>
+                <div class="option-row"><div><strong>With Cut And Dry</strong><span class="service-meta">165 min</span></div><div class="price">$130</div></div>
+                <div class="option-row"><div><strong>Color Only</strong><span class="service-meta">45 min</span></div><div class="price">$70</div></div>
+                <div class="addon-list">
+                  <h3 class="addon-heading">Optional add-ons</h3>
+                  <div class="addon-group">
+                    <h4>Keratin</h4>
+                    <p class="service-meta">Choose up to one</p>
+                    <div class="option-row">
+                      <strong>Keratin Color Lock &amp; Smooth</strong>
+                      <div class="addon-cost"><span class="price">+$75</span><span class="service-meta">+50 min</span></div>
+                      <p>Works on all hair types for up to 4-6 weeks. Locks in color, extends vibrancy, and protects from fading. Reduces frizz and blocks humidity for 3-6 weeks. Available as an add-on to all color services.</p>
+                    </div>
+                  </div>
+                  <div class="addon-group">
+                    <h4>Heat styling</h4>
+                    <p class="service-meta">Choose up to one</p>
+                    <div class="option-row">
+                      <strong>Heat Styling - Curled</strong>
+                      <div class="addon-cost"><span class="price">+$10</span><span class="service-meta">+20 min</span></div>
+                      <p>Heat styling with a curling iron.</p>
+                    </div>
+                    <div class="option-row">
+                      <strong>Heat Styling - Straighten</strong>
+                      <div class="addon-cost"><span class="price">+$10</span><span class="service-meta">+20 min</span></div>
+                      <p>Heat styling with a straightening iron.</p>
+                    </div>
+                    <div class="option-row">
+                      <strong>Roller Curls</strong>
+                      <div class="addon-cost"><span class="price">+$10</span><span class="service-meta">+30 min</span></div>
+                      <p>Rollers applied during blowout to achieve and set a voluminous soft curl.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </details>
+            <details class="service-dropdown">
+              <summary>
+                <div>
+                  <strong>All Over Base Color</strong>
+                  <p>All over single custom color from roots to ends. Does not include blowdry or haircut.</p>
+                  <div class="service-meta">4 options &middot; $100+ &middot; 150+ min</div>
+                </div>
+              </summary>
+              <div class="option-list">
+                <p class="service-meta">Choose one service option (required)</p>
+                <div class="option-row"><div><strong>With Blowdry</strong><span class="service-meta">165 min</span></div><div class="price">$125</div></div>
+                <div class="option-row"><div><strong>With Haircut</strong><span class="service-meta">170 min</span></div><div class="price">$130</div></div>
+                <div class="option-row"><div><strong>With Dry and Cut</strong><span class="service-meta">180 min</span></div><div class="price">$160</div></div>
+                <div class="option-row"><div><strong>Color Only</strong><span class="service-meta">150 min</span></div><div class="price">$100</div></div>
+                <div class="addon-list">
+                  <h3 class="addon-heading">Optional add-ons</h3>
+                  <div class="addon-group">
+                    <h4>Heat styling</h4>
+                    <p class="service-meta">Choose up to one</p>
+                    <div class="option-row">
+                      <strong>Heat Styling - Curled</strong>
+                      <div class="addon-cost"><span class="price">+$10</span><span class="service-meta">+20 min</span></div>
+                      <p>Heat styling with a curling iron.</p>
+                    </div>
+                    <div class="option-row">
+                      <strong>Heat Styling - Straighten</strong>
+                      <div class="addon-cost"><span class="price">+$10</span><span class="service-meta">+20 min</span></div>
+                      <p>Heat styling with a straightening iron.</p>
+                    </div>
+                    <div class="option-row">
+                      <strong>Roller Curls</strong>
+                      <div class="addon-cost"><span class="price">+$10</span><span class="service-meta">+30 min</span></div>
+                      <p>Rollers applied during blowout to achieve and set a voluminous soft curl.</p>
+                    </div>
+                  </div>
+                  <div class="addon-group">
+                    <h4>Keratin</h4>
+                    <p class="service-meta">Choose up to one</p>
+                    <div class="option-row">
+                      <strong>Keratin Color Lock &amp; Smooth</strong>
+                      <div class="addon-cost"><span class="price">+$75</span><span class="service-meta">+50 min</span></div>
+                      <p>Works on all hair types for up to 4-6 weeks. Locks in color, extends vibrancy, and protects from fading. Reduces frizz and blocks humidity for 3-6 weeks. Available as an add-on to all color services.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </details>
             <div class="service-row">
               <div>
-                <strong>Women’s Hair Cut</strong>
-                <p>
-                  Revitalize your look with a personalized hair cut, crafted to suit your unique style and preferences.
-                  Includes shampoo, conditioning, and blowdry.
-                </p>
-                <p>60 min</p>
+                <strong>&#10024; Weekly Reset &#10024;</strong>
+                <p>$50.00 deposit required</p>
+                <p>&#10024; 4 Blowouts for $100</p>
+                <p>This includes a double shampoo and relaxing scalp massage, blow dry and styled finish each visit.</p>
+                <p>Hot straightening iron or curling iron styling is additional.</p>
+                <p>All 4 appointments must be scheduled and completed before the end of the year or appointments will be forfeited.</p>
+                <p>Appointments can be rescheduled with at least 24 hours&rsquo; notice.</p>
+                <p>Late reschedules (within 24 hours of your appointment) will result in that session being forfeited.</p>
+                <div class="service-meta">60 min</div>
               </div>
-              <div class="price">$35</div>
+              <div class="price">$100</div>
+            </div>
+            <details class="service-dropdown">
+              <summary>
+                <div>
+                  <strong>Signature Shampoo &amp; Blowdry</strong>
+                  <p>Experience a rejuvenating hair cleanse followed by a professional blowout for a flawless finish that will leave you feeling fabulous! Additional $10 if you currently have extensions. Optional $10 add-on to heat style with a curling iron or straightening iron.</p>
+                  <div class="service-meta">2 options &middot; $30+ &middot; 60+ min</div>
+                </div>
+              </summary>
+              <div class="option-list">
+                <div class="option-row"><div><strong>Signature Shampoo &amp; Blowout</strong><span class="service-meta">60 min</span></div><div class="price">$30</div></div>
+                <div class="option-row"><div><strong>With Extensions</strong><span class="service-meta">80 min</span></div><div class="price">$40</div></div>
+                <div class="addon-list">
+                  <h3 class="addon-heading">Optional add-ons</h3>
+                  <div class="addon-group">
+                    <h4>Heat styling</h4>
+                    <p class="service-meta">Choose up to one</p>
+                    <div class="option-row">
+                      <strong>Heat Styling - Curled</strong>
+                      <div class="addon-cost"><span class="price">+$10</span><span class="service-meta">+20 min</span></div>
+                      <p>Heat styling with a curling iron.</p>
+                    </div>
+                    <div class="option-row">
+                      <strong>Heat Styling - Straighten</strong>
+                      <div class="addon-cost"><span class="price">+$10</span><span class="service-meta">+20 min</span></div>
+                      <p>Heat styling with a straightening iron.</p>
+                    </div>
+                    <div class="option-row">
+                      <strong>Roller Curls</strong>
+                      <div class="addon-cost"><span class="price">+$10</span><span class="service-meta">+30 min</span></div>
+                      <p>Rollers applied during blowout to achieve and set a voluminous soft curl.</p>
+                    </div>
+                  </div>
+                  <div class="addon-group">
+                    <h4>Keratin</h4>
+                    <p class="service-meta">Choose up to one</p>
+                    <div class="option-row">
+                      <strong>Keratin Color Lock &amp; Smooth</strong>
+                      <div class="addon-cost"><span class="price">+$75</span><span class="service-meta">+50 min</span></div>
+                      <p>Works on all hair types for up to 4-6 weeks. Locks in color, extends vibrancy, and protects from fading. Reduces frizz and blocks humidity for 3-6 weeks. Available as an add-on to all color services.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </details>
+            <details class="service-dropdown">
+              <summary>
+                <div>
+                  <strong>Heat Styling</strong>
+                  <p>In need of silky straight locks or glamorous curls only? This is a stand-alone service. Must arrive with clean, dry hair.</p>
+                  <div class="service-meta">2 options &middot; $15+ &middot; 15+ min</div>
+                </div>
+              </summary>
+              <div class="option-list">
+                <div class="option-row"><div><strong>Curling Iron</strong><span class="service-meta">15 min</span></div><div class="price">$15</div></div>
+                <div class="option-row"><div><strong>Straightening Iron</strong><span class="service-meta">15 min</span></div><div class="price">$15</div></div>
+              </div>
+            </details>
+            <div class="service-row">
+              <div>
+                <strong>Sparkle &amp; Style</strong>
+                <p>Add a little sparkle to your day with curls, ponytails, buns, glitter, and fun finishing touches.</p>
+                <div class="service-meta">30 min</div>
+              </div>
+              <div class="price">$35+</div>
+            </div>
+            <details class="service-dropdown">
+              <summary>
+                <div>
+                  <strong>Feather Extensions</strong>
+                  <p>Attached to your hair with a bead. $7 per pheasant feather, $10 per fluffy rooster feather. Natural colors in stock. Must book out in advance for fashion colors.</p>
+                  <div class="service-meta">2 options &middot; $7+ &middot; 10+ min</div>
+                </div>
+              </summary>
+              <div class="option-list">
+                <div class="option-row"><div><strong>Pheasant Feather</strong><span class="service-meta">10 min</span></div><div class="price">$7+</div></div>
+                <div class="option-row"><div><strong>Rooster Feather</strong><span class="service-meta">10 min</span></div><div class="price">$10+</div></div>
+              </div>
+            </details>
+            <details class="service-dropdown">
+              <summary>
+                <div>
+                  <strong>&#10024; Hair Tinsel</strong>
+                  <p>Hair tinsel in a variety of fashion colors.</p>
+                  <div class="service-meta">3 options &middot; $15+ &middot; 20+ min</div>
+                </div>
+              </summary>
+              <div class="option-list">
+                <div class="option-row tinsel-option">
+                  <strong>Hand Tied</strong>
+                  <div class="price">$25+</div>
+                  <div class="tinsel-copy">
+                    <p>$5 per tie, 2&ndash;3 strands per tie &middot; 20 min</p>
+                    <p class="service-meta">5 ties &mdash; $25 <span aria-hidden="true">&middot;</span> 10 ties &mdash; $50</p>
+                    <p>Best for a subtle, delicate look with individual strands secured directly into the hair.</p>
+                  </div>
+                </div>
+                <div class="option-row tinsel-option">
+                  <strong>Beaded</strong>
+                  <div class="price">$15+</div>
+                  <div class="tinsel-copy">
+                    <p>$3 per bead, 3 strands per bead &middot; 20 min</p>
+                    <p class="service-meta">5 beads &mdash; $15 <span aria-hidden="true">&middot;</span> 10 beads &mdash; $30</p>
+                    <p>Best for a quicker application, colorful pops of sparkle, and clients who want an easier removal method.</p>
+                  </div>
+                </div>
+                <div class="option-row tinsel-option">
+                  <strong>Chunky Beaded</strong>
+                  <div class="price">$20+</div>
+                  <div class="tinsel-copy">
+                    <p>$4 per bead, 5 strands per bead &middot; 20 min</p>
+                    <p class="service-meta">5 beads &mdash; $20 <span aria-hidden="true">&middot;</span> 10 beads &mdash; $40</p>
+                    <p>Best for kids who want more visible color and sparkle in each section.</p>
+                  </div>
+                </div>
+              </div>
+            </details>
+            <div class="service-row">
+              <div>
+                <strong>Permanent Keratin Smoothing</strong>
+                <p>Maximum smoothing, curl reduction, and shine.</p>
+                <p>Eliminates frizz and dryness while improving manageability.</p>
+                <p>Best for coarse and resistant hair types.</p>
+                <p>Lasts up to 16 weeks.</p>
+                <div class="service-meta">150 min</div>
+              </div>
+              <div class="price">$250+</div>
             </div>
             <div class="service-row">
               <div>
-                <strong>Men’s Hair Cut</strong>
-                <p>
-                  Achieve your ideal look with a personalized men's haircut, crafted to suit your unique style and
-                  grooming preferences with expert care and precision.
-                </p>
-                <p>60 min</p>
+                <strong>6 Week Keratin Color Lock &amp; Smooth</strong>
+                <p>Works on all hair types for up to 4-6 weeks.</p>
+                <p>Locks in color, extends vibrancy, and protects from fading. Makes hair humidity and frizz resistant for 3-6 weeks.</p>
+                <p>Add-on to all color services in just 15 extra minutes.</p>
+                <p>Reduces frizz and blocks humidity.</p>
+                <div class="service-meta">90 min</div>
               </div>
-              <div class="price">$35</div>
+              <div class="price">$75</div>
+            </div>
+            <div class="service-row">
+              <div>
+                <strong>Consultation</strong>
+                <p>Consultations are free!</p>
+                <div class="service-meta">15 min</div>
+              </div>
+              <div class="price">$0</div>
             </div>
           </div>
         </div>
